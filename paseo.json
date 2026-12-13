@@ -1,0 +1,13 @@
+{
+  "metadataGeneration": {
+    "branchName": {
+      "instructions": "Prefix branches with feat/ or fix/"
+    },
+    "commitMessage": {
+      "instructions": "Use Conventional Commits with a scope."
+    },
+    "pullRequest": {
+      "instructions": "Include a bulleted list of changes under a \"What's Changed\" section header."
+    }
+  }
+}
